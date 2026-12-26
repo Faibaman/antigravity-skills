@@ -1,0 +1,33 @@
+Installed plugins:
+- agy-fast (enabled, 0.4.0)
+    Components: 1 rule, 1 MCP server, 1 hook
+- android-cli-plugin (enabled, 1.0.16625370)
+    Source:     antigravity-plugins-official
+    Components: 3 skills
+- auth0 (enabled, 2.8.0-agy.76e18c6c)
+    Source:     antigravity-plugins-partners
+    Components: 1 skill, 1 rule
+- chrome-devtools-plugin (enabled, 1.14.0)
+    Source:     antigravity-plugins-official
+    Components: 7 skills
+- firebase (enabled, 1.0.3-agy.d2375b50)
+    Source:     antigravity-plugins-official
+    Components: 13 skills, 1 agent, 1 rule
+- gemini-api (enabled, 2.16.0)
+    Source:     antigravity-plugins-official
+    Components: 6 skills, 1 MCP server
+- gmail (enabled, 0.0.10)
+    Source:     antigravity-plugins-official
+    Components: 1 skill
+- mumo (enabled, 1.0.0-agy.e55143e1)
+    Source:     antigravity-plugins-partners
+    Components: 1 skill, 1 rule, 1 MCP server
+- ponytail (enabled, 5.4.0)
+    Source:     antigravity
+    Components: 7 skills
+- superpowers (enabled, 7.1.0)
+    Source:     antigravity
+    Components: 15 skills
+- unslop (enabled)
+    Source:     claude-code
+    Components: 1 skill
